@@ -1,0 +1,8 @@
+{
+  "name": "northeast-trades-connect",
+  "version": "1.0.0",
+  "description": "Simple trades connector for Northeast US shortage markets",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
